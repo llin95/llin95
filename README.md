@@ -3,10 +3,10 @@
 Practical notes from running local LLM inference on an Intel Arc Pro B70 32 GB system.
 
 | Guide | Scope | Current takeaway |
-| [Intel Arc Pro B70 + B-Line (Xenithium) setup](https://github.com/llin95/-Intel-Arc-Pro-B70-llama.cpp-SYCL-Setup/blob/main/qwen4-bline-b70.md) | B-Line SYCL/ESIMD AOT builds, isolated NEO 26.44 runtime, Qwen4-35B-A3B 4-bit serving, DBlaze-FT drafting | Current preferred Qwen4 path uses B-Line v1.0.0, int8-v4 KV, 1M context, 16 slots, RESERVE=1.6, and the DBlaze-FT drafter. |
 |---|---|---|
-| [Intel Arc Pro B70 + llama.cpp SYCL setup](https://github.com/llin95/-Intel-Arc-Pro-B70-llama.cpp-SYCL-Setup) | llama.cpp SYCL builds, runtime environment, GGUF serving, release checks | Best validated Qwen3.6 GGUF path uses f16 KV, flash attention, `--parallel 1`, `-b 8192`, `-ub 4096`. |
-| [Intel Arc Pro B70 + vLLM XPU + Qwen3.8-27B](https://github.com/llin95/-Intel-Arc-Pro-B70-llama.cpp-SYCL-Setup/blob/main/qwen38-vllm-xpu-b70.md) | vLLM XPU Docker serving, Qwen3.8 GPTQ INT4, FP8 KV, MTP4 | Current preferred Qwen3.8 path uses vLLM v0.30, `float16`, FP8 KV, MTP4, 180K context, and medium reasoning defaults. |
+| [Intel Arc Pro B70 + B-Line (Xenithium) setup](https://github.com/llin95/Intel-Arc-Pro-B70-local-llm-Setup/blob/main/qwen4-bline-b70.md) | B-Line SYCL/ESIMD AOT builds, isolated NEO 26.44 runtime, Qwen4-35B-A3B 4-bit serving, DBlaze-FT drafting | Current preferred Qwen4 path uses B-Line v1.0.0, int8-v4 KV, 1M context, 16 slots, RESERVE=1.6, and the DBlaze-FT drafter. |
+| [Intel Arc Pro B70 + llama.cpp SYCL setup](https://github.com/llin95/Intel-Arc-Pro-B70-local-llm-Setup) | llama.cpp SYCL builds, runtime environment, GGUF serving, release checks | Best validated Qwen3.6 GGUF path uses f16 KV, flash attention, `--parallel 1`, `-b 8192`, `-ub 4096`. |
+| [Intel Arc Pro B70 + vLLM XPU + Qwen3.8-27B](https://github.com/llin95/Intel-Arc-Pro-B70-local-llm-Setup/blob/main/qwen38-vllm-xpu-b70.md) | vLLM XPU Docker serving, Qwen3.8 GPTQ INT4, FP8 KV, MTP4 | Current preferred Qwen3.8 path uses vLLM v0.30, `float16`, FP8 KV, MTP4, 180K context, and medium reasoning defaults. |
 
 ## Current Focus
 
